@@ -322,7 +322,38 @@
         </p>
       </div>
     </td>
+       <tr>
+    <td width="50%" valign="top">
+      <div style="background: linear-gradient(135deg, #0F172A 0%, #1E1B4B 100%); border-radius: 20px; padding: 20px; margin: 10px;">
+        <h3 align="center" style="color: #00F7FF;">📈 BetterGrowth Solutions</h3>
+        <p align="center">
+          <img src="https://img.shields.io/badge/Admin_Dashboard-4F46E5?style=flat-square" />
+          <img src="https://img.shields.io/badge/SMTP_Email_Infra-D14836?style=flat-square&logo=gmail&logoColor=white" />
+          <img src="https://img.shields.io/badge/Onboarding_CMS-10B981?style=flat-square" />
+          <img src="https://img.shields.io/badge/Analytics-F59E0B?style=flat-square" />
+        </p>
+        <p>Performance marketing &amp; CMS portal for an agency, featuring a custom admin panel, real-time agent tracking dashboard, and dedicated automated SMTP email infrastructure.</p>
+        <p align="center">
+          <img src="https://img.shields.io/badge/99.4%25-Email_Deliverability-10B981?style=flat-square" />
+          <img src="https://img.shields.io/badge/Automated-Lead_Onboarding-3B82F6?style=flat-square" />
+          <img src="https://img.shields.io/badge/Real--Time-Admin_Workflows-EF4444?style=flat-square" />
+        </p>
+        <p align="center">
+          <a href="https://rajvardhansingh.in/projects/bettergrowth-solutions" target="_blank">
+            <img src="https://img.shields.io/badge/📖_Case_Study-FF6B35?style=for-the-badge" />
+          </a>
+          <a href="https://bettergrowthsolutions.com/" target="_blank">
+            <img src="https://img.shields.io/badge/🌐_Live-13B26C?style=for-the-badge" />
+          </a>
+        </p>
+      </div>
+    </td>
+   
+        
    </tr>
+   </tr>
+
+  
 </table>
 
 <!-- ANIMATED DIVIDER -->
