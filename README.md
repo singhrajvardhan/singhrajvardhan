@@ -4,7 +4,7 @@
 
 <!-- GLOWING BADGES -->
 <p align="center">
-  <img src="https://img.shields.io/badge/🌟_BCA_FINAL_YEAR-4F46E5?style=for-the-badge&logo=graduation-cap&logoColor=white&logoWidth=25&labelColor=1E1B4B" alt="BCA Final Year" />
+  <img src="https://img.shields.io/badge/🌟_BCA_Graduate-4F46E5?style=for-the-badge&logo=graduation-cap&logoColor=white&logoWidth=25&labelColor=1E1B4B" alt="BCA Final Year" />
   <img src="https://img.shields.io/badge/🚀_AVAILABLE_FOR_WORK-10B981?style=for-the-badge&logo=upwork&logoColor=white&logoWidth=25&labelColor=064E3B" alt="Available for Work" />
   <img src="https://img.shields.io/badge/🏆_7%2B_PROJECTS-EF4444?style=for-the-badge&logo=codefactor&logoColor=white&logoWidth=25&labelColor=7F1D1D" alt="7+ Projects" />
 </p>
@@ -55,7 +55,7 @@
   <tr>
     <td width="60%" style="padding: 20px;">
       <p style="font-size: 18px; line-height: 1.8;">
-        🎯 I'm a <b style="color: #00F7FF;">passionate Cloud & DevOps Engineer</b> and <b style="color: #00F7FF;">final-year BCA student</b> from Indore, India. 
+        🎯 I'm a <b style="color: #00F7FF;">passionate Cloud & DevOps Engineer</b> and <b style="color: #00F7FF;">Graduate BCA student</b> from Indore, India. 
         I specialize in building <b>scalable, secure, and automated cloud infrastructure</b> that bridges the gap between development and operations.
       </p>
       <br/>
