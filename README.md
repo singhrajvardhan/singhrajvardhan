@@ -55,7 +55,7 @@
   <tr>
     <td width="60%" style="padding: 20px;">
       <p style="font-size: 18px; line-height: 1.8;">
-        🎯 I'm a <b style="color: #00F7FF;">passionate Cloud & DevOps Engineer</b> and <b style="color: #00F7FF;">Graduate BCA student</b> from Indore, India. 
+        🎯 I'm a <b style="color: #00F7FF;">passionate Cloud & DevOps Engineer</b> and <b style="color: #00F7FF;"> BCA Graduate </b> from Indore, India. 
         I specialize in building <b>scalable, secure, and automated cloud infrastructure</b> that bridges the gap between development and operations.
       </p>
       <br/>
